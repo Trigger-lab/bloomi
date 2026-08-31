@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bloomi</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f4f4f7; color: #333; }
+    .wrapper { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 24px rgba(0,0,0,0.08); }
+    .header { background: linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%); padding: 40px 48px; text-align: center; }
+    .header h1 { color: #ffffff; font-size: 28px; font-weight: 800; letter-spacing: -0.5px; }
+    .header p { color: rgba(255,255,255,0.8); font-size: 14px; margin-top: 6px; }
+    .body { padding: 40px 48px; }
+    .greeting { font-size: 18px; font-weight: 600; color: #1a1a2e; margin-bottom: 16px; }
+    .content { font-size: 15px; line-height: 1.7; color: #4b5563; white-space: pre-line; }
+    .divider { height: 1px; background: #e5e7eb; margin: 32px 0; }
+    .footer { padding: 24px 48px; background: #f9fafb; text-align: center; border-top: 1px solid #e5e7eb; }
+    .footer p { font-size: 12px; color: #9ca3af; line-height: 1.6; }
+    .footer a { color: #7c3aed; text-decoration: none; }
+    .badge { display: inline-block; background: linear-gradient(135deg, #7c3aed, #06b6d4); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 4px 12px; border-radius: 99px; margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="header">
+      <div class="badge">Bloomi</div>
+      <h1>Learning, Elevated.</h1>
+      <p>Your gateway to knowledge</p>
+    </div>
+
+    <div class="body">
+      <p class="greeting">Hello, {{ username }} 👋</p>
+      <p class="content">{{ your_email_content }}</p>
+
+      <div class="divider"></div>
+
+      <p style="font-size:13px; color:#9ca3af; text-align:center;">
+        This email was sent to <strong>{{ recipient_email }}</strong>
+      </p>
+    </div>
+
+    <div class="footer">
+      <p>
+        &copy; 2026 Bloomi — MistNex Dynamics.<br />
+        You received this because you have an account on Bloomi.<br />
+        <a href="#">Unsubscribe</a> &middot; <a href="#">Privacy Policy</a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>

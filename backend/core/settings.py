@@ -209,6 +209,9 @@ DEFAULT_FROM_EMAIL = config("DEFAULT_FROM_EMAIL")
 # --------------------------------------------------
 # CORS / CSRF
 # --------------------------------------------------
+CORS_ALLOW_ALL_ORIGINS = True
+CORS_ALLOW_CREDENTIALS = True
+
 CORS_ORIGIN_WHITELIST = [
     'http://localhost:3000',
     'http://localhost:5173',
@@ -216,8 +219,14 @@ CORS_ORIGIN_WHITELIST = [
     'https://test.com',
 ]
 
+CORS_ALLOWED_ORIGIN_REGEXES = [
+    r"^https://.*\.vercel\.app$",
+]
+
 CSRF_TRUSTED_ORIGINS = [
-    'https://test.com',
+    'http://localhost:5173',
+    'http://127.0.0.1:5173',
+    'https://*.vercel.app',
 ]
 
 

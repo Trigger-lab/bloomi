@@ -21,7 +21,7 @@ import {
 } from '../services/api';
 import LiveClassroomModal from '../components/LiveClassroomModal';
 
-const BASE_URL = 'http://localhost:8000';
+const BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
 // ─── Shared helpers ───────────────────────────────────────────────────────────
 const ic = 'w-full bg-gray-50 dark:bg-white/5 border border-black/10 dark:border-white/10 rounded-xl px-4 py-2.5 text-gray-900 dark:text-white text-sm focus:outline-none focus:border-violet-500 transition-all placeholder-gray-400 dark:placeholder-white/30';

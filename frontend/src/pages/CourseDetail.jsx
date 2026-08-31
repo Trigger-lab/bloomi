@@ -19,7 +19,7 @@ import { useAuth } from '../context/AuthContext';
 import CodePlayground from '../components/CodePlayground';
 import LiveClassroomModal from '../components/LiveClassroomModal';
 
-const BASE_URL = 'http://localhost:8000';
+const BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
 const LEVEL = {
   beginner:     { label: 'Beginner',     cls: 'bg-emerald-100 text-emerald-700 border-emerald-300 dark:bg-emerald-500/15 dark:text-emerald-400 dark:border-emerald-500/30' },
